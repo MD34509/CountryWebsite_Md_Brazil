@@ -14,8 +14,9 @@ body {
   border-radius: 8px;
 }
 
-.container {
+nav {
   display: flex;
+  padding: 10px 0;
 }
 
 nav a {
@@ -23,8 +24,11 @@ nav a {
   font-size: 20px;
   text-decoration: none;
   text-align: center;
+  color: #ffffff;
+  padding: 10px;
 }
 
 nav a:hover {
   background-color: yellow;
+  color: #002776;
 }
