@@ -30,29 +30,59 @@ nav a {
 }
 
 nav a:hover {
-  background-color: yellow;
+  background-color: #ffdf00;
   color: #002776;
 }
 
 .lmark {
   flex: 1;
   flex-direction: column;
-  border: solid 1px yellow;
+  border: solid 1px #ffdf00;
   border-radius: 20px;
   margin: 15px;
-  padding: 15px;
+  padding: 25px;
   justify-content: center;
   align-items: center;
   text-align: center;
+  font-size: 22px;
 }
 
 img {
+  width: 380px;
+  height: auto;
   border-radius: 10px;
 }
 
-footer {
+.facts {
+  border: solid 1px #ffdf00;
+  border-radius: 20px;
+  margin: 15px;
+  padding: 20px;
+  font-size: 22px;
+}
+
+.facts h2 {
+  color: #ffdf00;
   text-align: center;
-  padding: 15px;
-  border-top: solid 1px yellow;
+}
+
+footer {
+  background-color: #002776;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
   margin-top: 20px;
+}
+
+footer a {
+  color: #ffdf00;
+  text-decoration: none;
+  padding: 10px;
+}
+
+footer a:hover {
+  background-color: #ffdf00;
+  color: #002776;
+  border-radius: 8px;
 }
